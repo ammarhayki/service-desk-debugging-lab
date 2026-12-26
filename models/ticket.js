@@ -18,6 +18,7 @@ const ticketSchema = new mongoose.Schema({
         ref: 'User',
         required: true,
     },
+    
 }, { timestamps: true })
 
 const Ticket = mongoose.model('Ticket', ticketSchema)
