@@ -7,11 +7,11 @@
             <a href="/articles/new" class="button">New Article</a>
         <% } %>
 
-        <% if (articles.length === 0) { %>
+        <% if (article.length === 0) { %>
             <p>No articles yet.</p>
         <% } %>
         <div class="cards">
-            <% articles.forEach((article) => { %>
+            <% article.forEach((article) => { %>
                 <article class="card">
                     <h2><%= article.title %></h2>
                     <p><%= article.category %></p>
